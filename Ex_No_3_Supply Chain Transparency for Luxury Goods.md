@@ -1,4 +1,4 @@
-# Aim:
+<img width="1920" height="1200" alt="Screenshot (162)" src="https://github.com/user-attachments/assets/db023e43-aa42-4f8b-be56-8b0b422ba8f8" /># Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 # Algorithm:
 The manufacturer records product creation details on-chain.
@@ -51,18 +51,20 @@ contract LuxurySupplyChain {
 # Expected Output:
 A luxury good (e.g., a Rolex watch) is registered on-chain.
 
+<img width="1920" height="1200" alt="Screenshot (158)" src="https://github.com/user-attachments/assets/715e4f06-fa96-47af-86e2-15c430ad66d0" />
 
 Ownership is transferred at every checkpoint.
 
+<img width="1920" height="1200" alt="Screenshot (159)" src="https://github.com/user-attachments/assets/3f094e4a-91cf-419d-9a39-264864e8ebc6" />
 
 Buyers can check the authenticity before purchasing.
 
 
 # High-Level Overview:
 Helps prevent counterfeit luxury goods.
-
-
 Teaches real-world supply chain use cases.
+<img width="1920" height="1200" alt="Screenshot (160)" src="https://github.com/user-attachments/assets/caeb4091-833b-462e-b232-49be4d94acdf" />
+
 
 # RESULT : 
-
+Thus a smart contract that tracks the supply chain of luxury goods, ensuring authenticity has been done successfully
