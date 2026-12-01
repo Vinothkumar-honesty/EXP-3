@@ -1,4 +1,4 @@
-<img width="1920" height="1200" alt="Screenshot (162)" src="https://github.com/user-attachments/assets/db023e43-aa42-4f8b-be56-8b0b422ba8f8" /># Aim:
+# Aim:
 To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
 # Algorithm:
 The manufacturer records product creation details on-chain.
